@@ -11,5 +11,8 @@ fn main() {
 
     let end = editor_lines::locate_line("a\nb", 3);
     assert(end.ok && end.line == 1 && end.col == 1);
+    assert(editor_lines::lines_diagnostic(0) == "ok");
+    assert(editor_lines::lines_diagnostic(1) == "offset_out_of_bounds");
+    assert(editor_lines::lines_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
