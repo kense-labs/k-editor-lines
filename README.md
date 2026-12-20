@@ -1,6 +1,6 @@
 # k-editor-lines
 
-K1264 · 增量行索引 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1264 · 增量行索引 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 增量行索引偏移定位器，将字节偏移精确映射为 0-based 行号与列偏移并拒绝越界字节位置。
 
@@ -11,7 +11,7 @@ K1264 · 增量行索引 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_lines;`：
 
 ```sh
-k add kense-labs/k-editor-lines --version "^0.1.0"
+k add kense-labs/k-editor-lines --version "^0.1.1"
 k lock
 k audit
 ```
