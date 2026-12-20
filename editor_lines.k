@@ -1,7 +1,7 @@
 namespace editor_lines;
 
 import std;
-import .internal.core;
+import .internal.editor_lines_core;
 
 struct LineLoc {
     ok:   bool = false,
