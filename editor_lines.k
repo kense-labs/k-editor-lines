@@ -10,13 +10,13 @@ struct LineLoc {
     col:  i64  = 0,
 }
 
-fn lines_diagnostic(rc: i64) -> const u8[:] {
+inline fn lines_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "offset_out_of_bounds"; }
     return "unknown_error";
 }
 
-fn locate_line(text: const u8[:], offset: i64) -> LineLoc {
+inline fn locate_line(text: const u8[:], offset: i64) -> LineLoc {
     if offset < 0 || offset > text.len {
         return LineLoc { ok: false, rc: 1, .. };
     }
